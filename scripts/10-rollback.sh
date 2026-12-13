@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-eu-north-1}"
 echo "Available task definition revisions:"
 aws ecs list-task-definitions --family-prefix cloud-messenger-task --sort DESC --region "$REGION"
 read -r -p "Enter previous revision number, for example 3: " REVISION

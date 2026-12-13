@@ -26,7 +26,7 @@ Open `http://<JENKINS_PUBLIC_IP>:8080`, paste initial admin password, install su
 - Trigger: Poll SCM `H/2 * * * *` for the lab
 
 ## 5. Update Jenkinsfile
-Replace `YOUR_AWS_ACCOUNT_ID` in `Jenkinsfile` with your 12-digit account ID. Do not put AWS secret keys in the file; Jenkins uses its EC2 instance profile.
+Your account ID is already filled in `Jenkinsfile`. Do not put AWS secret keys in the file; Jenkins uses its EC2 instance profile.
 
 ## 6. Optional job XML import
-Replace `YOUR_USERNAME` in `jenkins/job-config.xml`, then import through Jenkins CLI or create the job manually in the UI. Manual UI creation is recommended for learning.
+The GitHub URL is already set in `jenkins/job-config.xml`; import through Jenkins CLI or create the job manually in the UI. Manual UI creation is recommended for learning.

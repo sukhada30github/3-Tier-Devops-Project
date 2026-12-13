@@ -7,8 +7,8 @@ pipeline {
   }
 
   environment {
-    AWS_REGION      = 'ap-south-1'
-    AWS_ACCOUNT_ID  = 'YOUR_AWS_ACCOUNT_ID'
+    AWS_REGION      = 'eu-north-1'
+    AWS_ACCOUNT_ID  = '433344340360'
     ECR_REPO        = 'cloud-messenger-app'
     ECS_CLUSTER     = 'cloud-messenger-cluster'
     ECS_SERVICE     = 'cloud-messenger-service'

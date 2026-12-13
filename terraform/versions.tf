@@ -8,11 +8,10 @@ terraform {
     }
   }
 
-  # Replace <account-id> before terraform init.
   backend "s3" {
-    bucket       = "cm-tfstate-<account-id>-ap-south-1"
+    bucket       = "cm-tfstate-433344340360-eu-north-1"
     key          = "cloud-messenger/terraform.tfstate"
-    region       = "ap-south-1"
+    region       = "eu-north-1"
     encrypt      = true
     use_lockfile = true
   }

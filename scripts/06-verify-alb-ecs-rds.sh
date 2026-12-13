@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-eu-north-1}"
 ALB="${ALB_DNS:-$(aws elbv2 describe-load-balancers --region "$REGION" --query 'LoadBalancers[?LoadBalancerName==`cloud-messenger-alb`].DNSName' --output text)}"
 [[ -n "$ALB" && "$ALB" != "None" ]] || { echo "❌ ALB not found. Set ALB_DNS manually."; exit 1; }
 echo "🌐 ALB: http://$ALB"

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-eu-north-1}"
 ACCOUNT_ID="$(aws sts get-caller-identity --query Account --output text)"
 BUCKET="${TFSTATE_BUCKET:-cm-tfstate-${ACCOUNT_ID}-${REGION}}"
 echo "🪣 Creating/checking bucket: $BUCKET"
@@ -14,4 +14,4 @@ aws s3api put-bucket-encryption --bucket "$BUCKET" \
 aws s3api put-public-access-block --bucket "$BUCKET" \
   --public-access-block-configuration BlockPublicAcls=true,IgnorePublicAcls=true,BlockPublicPolicy=true,RestrictPublicBuckets=true
 echo "✅ State bucket ready: $BUCKET"
-echo "👉 Replace <account-id> in terraform/versions.tf with: $ACCOUNT_ID"
+echo "👉 Backend in terraform/versions.tf must use bucket: $BUCKET"

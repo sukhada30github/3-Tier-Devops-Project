@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-eu-north-1}"
 echo "📊 ECS service"
 aws ecs describe-services --cluster cloud-messenger-cluster --services cloud-messenger-service --region "$REGION" \
   --query 'services[0].{Status:status,Desired:desiredCount,Running:runningCount,Events:events[:5]}'

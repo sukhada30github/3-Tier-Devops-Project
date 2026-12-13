@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-REGION="${AWS_REGION:-ap-south-1}"
+REGION="${AWS_REGION:-eu-north-1}"
 ACCOUNT_ID="$(aws sts get-caller-identity --query Account --output text)"
 REGISTRY="$ACCOUNT_ID.dkr.ecr.$REGION.amazonaws.com"
 IMAGE_TAG="${IMAGE_TAG:-v1}"

@@ -1,7 +1,7 @@
 # 🖥️ AWS Console checklist
 
 ## EC2 dev workstation
-- [ ] Region Mumbai `ap-south-1`
+- [ ] Region Stockholm `eu-north-1`
 - [ ] `dev-workstation`, Ubuntu 24.04, `t3.medium`, 20 GB
 - [ ] SSH 22 from My IP only
 - [ ] Instance Running, status checks 2/2

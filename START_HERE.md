@@ -1,7 +1,7 @@
 # 🪜 START HERE — Exact implementation sequence
 
 ## 1️⃣ AWS Console: launch dev EC2
-- Region: Mumbai `ap-south-1`
+- Region: Stockholm `eu-north-1`
 - Name: `dev-workstation`
 - Ubuntu Server 24.04 LTS, `t3.medium`, 20 GB
 - Key pair: `cloud-messenger-key.pem`
@@ -38,14 +38,14 @@ git init
 git add .
 git commit -m "Initial commit - employee management app"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/cloud-messenger-3tier.git
+git remote add origin https://github.com/hey-tanay/3-tier-Devops-Project.git
 git push -u origin main
 ```
 
 ## 6️⃣ Terraform state bucket
 ```bash
 bash scripts/02-create-tfstate-bucket.sh
-# Replace <account-id> in terraform/versions.tf
+# Backend bucket is already set in terraform/versions.tf
 ```
 
 ## 7️⃣ Terraform plan and create ECR

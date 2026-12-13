@@ -1,4 +1,4 @@
-aws_region = "ap-south-1"
+aws_region = "eu-north-1"
 project_name = "cloud-messenger"
 environment = "lab"
 image_tag = "v1"
